@@ -1,3 +1,5 @@
-# Demo
+# My First GitHub Repository
 
-Hey !
+## About Me
+- Name: Pham Vi Thanh
+- Class: C2607L
